@@ -1,4 +1,5 @@
 ﻿using Microsoft.UI.Xaml.Input;
+using RoladorDados.Models;
 
 namespace RoladorDados
 {
@@ -25,11 +26,12 @@ namespace RoladorDados
 
         private void RolarDadoBtn_Clicked(object sender, EventArgs e)
         {
-            int n = Convert.ToInt32(QteLadosPck.SelectedItem);
-            int valor;
-            Random rnd = new();
-            valor = rnd.Next(1, n + 1);
-            NumSorteadoLbl.Text = Convert.ToString(valor);
+            //int n = Convert.ToInt32(QteLadosPck.SelectedItem);
+            //int valor;
+            //Random rnd = new();
+            //valor = rnd.Next(1, n + 1);
+            Dado dado = new Dado(7);
+            NumSorteadoLbl.Text = Convert.ToString(dado.LadoSorteado);
 
 
         }
